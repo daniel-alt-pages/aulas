@@ -1,0 +1,29 @@
+{
+  "cursos": [
+    {
+      "id": "e72c2a4a-e6ff-4eeb-bb11-14d98282abaa",
+      "nombre": "jjj",
+      "seccion": "Sección A",
+      "profesorId": "profesor001",
+      "color": "bg-gradient-to-br from-blue-500 to-indigo-600",
+      "icono": "📚",
+      "descripcion": "",
+      "estudiantes": [],
+      "modulos": [],
+      "fecha_creacion": "2025-11-26T04:00:54.501Z"
+    },
+    {
+      "id": "6c5da807-1cc7-43e8-8144-f482d66f8a8c",
+      "nombre": "fisica",
+      "code": "",
+      "seccion": "Sección A",
+      "profesorId": "profesor001",
+      "color": "bg-gradient-to-br from-blue-500 to-indigo-600",
+      "icono": "📚",
+      "descripcion": "",
+      "estudiantes": [],
+      "modulos": [],
+      "fecha_creacion": "2025-12-02T21:57:32.324Z"
+    }
+  ]
+}
