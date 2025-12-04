@@ -7,7 +7,7 @@
 export const GoogleIntegrationService = {
     // Configuración
     config: {
-        clientId: 'YOUR_CLIENT_ID', // Se reemplazaría con env var
+        clientId: '57710634286-183u2j1h92b1qk585o46hpgqhvrmgrji.apps.googleusercontent.com', // Se reemplazaría con env var
         scopes: [
             'https://www.googleapis.com/auth/calendar',
             'https://www.googleapis.com/auth/drive',

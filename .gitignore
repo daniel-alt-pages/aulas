@@ -24,6 +24,8 @@ dist-ssr
 *.sw?
 
 # Google Cloud credentials
-google-credentials.json
-*.json.backup
-aula-genios-479318-9a1e2caca68a.json
+# google-credentials.json
+# *.json.backup
+# aula-genios-479318-9a1e2caca68a.json
+server/service-account.json
+credenciales.json
